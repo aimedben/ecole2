@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Glowing horizon arc -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M28,68 C39,58 69,58 80,68 L76,72 C67,64 41,64 32,72 Z" />
+    <!-- Graduation cap mortarboard -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 L26,43 L54,56 L82,43 Z" />
+    <!-- Graduation cap base -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M37,50 L37,61 C37,65 44.5,68.5 54,68.5 C63.5,68.5 71,65 71,61 L71,50 L54,58 Z" />
+    <!-- Tassel -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M78,44.5 L78,59 L81,59 L81,43.5 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M76.5,58.5 C76.5,57 82.5,57 82.5,58.5 L82.5,63 L76.5,63 Z" />
+</vector>

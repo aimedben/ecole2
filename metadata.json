@@ -1,0 +1,6 @@
+{
+  "name": "École",
+  "description": "Application locale de pointage scolaire pour cantine avec reconnaissance faciale hors ligne, tableau de bord administrateur et écran TV 16:9.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

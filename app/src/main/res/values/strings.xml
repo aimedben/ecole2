@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">École</string>
+    <string name="school_subtitle">Cantine Scolaire</string>
+    <string name="tv_welcome">Bienvenue</string>
+    <string name="tv_welcome_sub">à notre cantine scolaire</string>
+    <string name="tv_footer">Ensemble pour une école meilleure</string>
+</resources>
